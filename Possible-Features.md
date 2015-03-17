@@ -7,4 +7,13 @@ Some may be implemented or discarded.
 
 * Scripted UI (with default theme built-in that isn't editable)
 
+* Multiple window support.
+
+* Online Play?
+
+* Unlimited Players.
+
+* Ability for themes to switch between FoFiX style 2D track rendering(basically 2D images rendered in a 3D space), and full 3D everything.
+  * There are major advantages for ease of theming with the 2d track rendering.
+
 * Venues (includes stage, character models, instruments, etc., **will be the last thing implemented**)
