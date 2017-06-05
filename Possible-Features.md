@@ -15,6 +15,6 @@ Some may be implemented or discarded.
 * Ability for themes to switch between FoFiX style 2D track rendering(basically 2D images rendered in a 3D space), and full 3D everything.
   * There are major advantages for ease of theming with the 2d track rendering.
 
-* Ports: OpenGL ES (Raspberry Pi, Android, etc.), GX (Wii/Gamecube graphics API)
+* Ports: OpenGL ES (Raspberry Pi, Android, etc.)
 
 * Venues (includes stage, character models, instruments, etc., **will be the last thing implemented**)
