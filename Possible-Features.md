@@ -8,7 +8,7 @@ Some may be implemented or discarded.
 
 * Multiple window support.
 
-* Online Play?
+* Online Play
 
 * Unlimited Players.
 
