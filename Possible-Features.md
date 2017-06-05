@@ -17,4 +17,4 @@ Some may be implemented or discarded.
 
 * Ports: OpenGL ES (Raspberry Pi, Android, etc.)
 
-* Venues (includes stage, character models, instruments, etc., **will be the last thing implemented**)
+* Venues (includes stage, character models, instruments, etc., **low priority**)
