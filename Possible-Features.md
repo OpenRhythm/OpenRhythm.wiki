@@ -3,7 +3,6 @@
 Here is a simple list to keep track of ideas for the engine.<br> 
 Some may be implemented or discarded.
 <br>
-* ~~Virtual File System~~ (Done)
 
 * Scripted UI (with default theme built-in that isn't editable)
 
